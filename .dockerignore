@@ -1,0 +1,7 @@
+.git
+.idea
+**/.idea
+**/target
+**/data
+.env
+**/suvika-media-upload
